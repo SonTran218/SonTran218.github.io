@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hoang-Son Tran, mathematician at the National University of Singapore. Research in probability, determinantal sampling, statistical inference, and machine learning.">
+  <meta name="theme-color" content="#152b36">
+  <meta property="og:title" content="Hoang-Son Tran · Probability & Machine Learning">
+  <meta property="og:description" content="Research, publications, teaching, and academic background of Hoang-Son Tran.">
+  <meta property="og:type" content="website">
+  <title>Hoang-Son Tran · Probability & Machine Learning</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="publications.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+  <div class="top-strip"><span>MATHEMATICS</span><span>National University of Singapore</span></div>
+  <header>
+    <a class="wordmark" href="#home">Hoang-Son Tran<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="home">
+    <!-- Edit your introduction and links in this section. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="tiny-line"></span>PROBABILITY · GEOMETRY · LEARNING</div>
+        <h1 id="hero-title">Understanding<br>structure.<br><em>Improving sampling.</em></h1>
+        <p class="intro">I’m Hoang-Son Tran, a mathematician working at the interface of probability, statistical mechanics, and machine learning.</p>
+        <p class="bio">I study how regularity, geometry, and dependence lead to sharper quantitative guarantees, from determinantal sampling to statistical inference.</p>
+        <div class="hero-links">
+          <a class="button" href="#research">Explore my research</a>
+          <a class="text-link" href="#publications">Publications & preprints</a>
+        </div>
+        <div class="affiliation">Research Associate · Department of Mathematics<br><strong>National University of Singapore</strong></div>
+        <div class="profile-links" aria-label="Academic profiles">
+          <a href="mailto:hoangson.tran@nus.edu.sg">Email</a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=qD-jukUAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://drive.google.com/file/d/1aJ_3uZAwS6Q9IGsQNvHWGSRQJpnxGOHY/view" target="_blank" rel="noopener noreferrer">Full CV</a>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="visual-top"><span>DEPENDENCE CHANGES THE PICTURE</span><span class="visual-tag">An illustration</span></div>
+        <h2>A little repulsion.<br>A different distribution.</h2>
+        <div class="plots">
+          <div><svg id="independent" viewBox="0 0 210 240" role="img" aria-label="Illustrative independent points"></svg><span>Independent points</span></div>
+          <div><svg id="repulsive" viewBox="0 0 210 240" role="img" aria-label="Illustrative well-spaced points"></svg><span>Repulsive points</span></div>
+        </div>
+        <div class="visual-bottom">
+          <p>Negative dependence can encourage more evenly spread samples.</p>
+          <button id="resample" type="button">Resample points <span aria-hidden="true">↻</span></button>
+        </div>
+        <p class="plot-note">Schematic comparison. The repulsive pattern uses a spacing heuristic, not an exact DPP sampler.</p>
+        <noscript><p class="plot-note">Enable JavaScript to explore the sampling illustration.</p></noscript>
+      </div>
+    </section>
+    <div class="interest-band"><span>RESEARCH INTERESTS</span><p>Determinantal point processes <i>/</i> Statistical inference <i>/</i> Correlated systems</p></div>
+
+    <section id="research" class="section research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <div><div class="eyebrow">RESEARCH</div><h2 id="research-title">Structure as a source<br>of quantitative gains.</h2></div>
+        <p>A common question runs through my work: how can additional structure in a stochastic model improve what we can prove and compute?</p>
+      </div>
+      <div class="research-grid">
+        <article>
+          <span class="topic-icon" aria-hidden="true">∴</span>
+          <h3>Sampling & approximation</h3>
+          <p>Determinantal point processes for numerical integration, minibatches, and coresets. I construct kernels that exploit geometry and the regularity of observables to reduce variance.</p>
+          <div class="keywords">DPPs / Spectral kernels / Wavelets</div>
+        </article>
+        <article>
+          <span class="topic-icon" aria-hidden="true">∫</span>
+          <h3>Statistical inference</h3>
+          <p>Quantitative guarantees for statistical models with latent or network structure, including Gaussian mixtures, graphical models, and multi-reference alignment.</p>
+          <div class="keywords">Mixtures / Latent models / Learning</div>
+        </article>
+        <article>
+          <span class="topic-icon" aria-hidden="true">∆</span>
+          <h3>Correlated random systems</h3>
+          <p>Fluctuations, scaling limits, and dynamics of interacting particle systems, with connections to statistical mechanics and Gaussian analytic functions.</p>
+          <div class="keywords">CLTs / Particle systems / Dynamics</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Add and edit papers in publications.js. -->
+    <section id="publications" class="section publications" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <div><div class="eyebrow">RESEARCH OUTPUT</div><h2 id="publications-title">Publications & preprints.</h2></div>
+        <div class="filters" role="group" aria-label="Filter publications" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="sampling" aria-pressed="false">Sampling</button>
+          <button type="button" data-filter="inference" aria-pressed="false">Inference</button>
+          <button type="button" data-filter="probability" aria-pressed="false">Probability</button>
+        </div>
+      </div>
+      <p class="selection-note">Work on sampling, statistical learning, and quantitative probability.</p>
+      <div id="paper-list"><p>Find my publications on <a class="text-link" href="https://scholar.google.com/citations?hl=en&amp;user=qD-jukUAAAAJ">Google Scholar</a> or my <a class="text-link" href="https://sites.google.com/view/hoangson-tran">previous homepage</a>.</p></div>
+      <p class="filter-count" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="section personal" aria-label="Teaching and academic background">
+      <div id="teaching">
+        <div class="eyebrow">TEACHING</div><h2>Mathematics, made clear.</h2>
+        <p>My undergraduate education at Hanoi University of Education, an institution dedicated to training teachers, shaped my approach to teaching. I value clear explanations, careful reasoning, and time spent understanding students’ questions, including after class when needed.</p>
+        <div class="teaching-item"><span>At NUS</span><strong>MA1521 · Calculus for Computing</strong></div>
+        <div class="teaching-item"><span>Recognition</span><strong>Graduate Tutor Merit Award, 2024<br>Graduate Tutor Commendation Letters, 2023</strong></div>
+      </div>
+      <div id="cv">
+        <div class="eyebrow">ACADEMIC BACKGROUND</div><h2>A brief CV.</h2>
+        <div class="timeline">
+          <div><span>Current</span><h3>Research Associate</h3><p>Department of Mathematics<br>National University of Singapore</p></div>
+          <div><span>2026</span><h3>PhD in Mathematics</h3><p>National University of Singapore<br>Supervisors: Subhroshekhar Ghosh and Tien-Cuong Dinh</p></div>
+          <div><span>Undergraduate</span><h3>Hanoi University of Education</h3><p>Vietnam</p></div>
+        </div>
+        <!-- To host your CV here, add cv.pdf and replace this href with "cv.pdf". -->
+        <a class="text-link cv-link" href="https://drive.google.com/file/d/1aJ_3uZAwS6Q9IGsQNvHWGSRQJpnxGOHY/view" target="_blank" rel="noopener noreferrer">View full CV</a>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div><div class="eyebrow">CONTACT</div><h2 id="contact-title">Let’s talk mathematics.</h2><p>I welcome conversations about probability, sampling, and their connections to machine learning.</p></div>
+      <div class="contact-links"><a class="button" href="mailto:hoangson.tran@nus.edu.sg">Get in touch</a><a href="mailto:hoangson.tran@nus.edu.sg">hoangson.tran@nus.edu.sg</a></div>
+    </section>
+  </main>
+  <footer><a class="wordmark" href="#home">Hoang-Son Tran<span class="wordmark-dot">.</span></a><p>Probability · Statistical mechanics · Machine learning</p><a href="#home">Back to top</a></footer>
+</body>
+</html>
